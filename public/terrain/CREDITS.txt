@@ -1,0 +1,14 @@
+Terrain textures from Poly Haven, released under CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+grass-detail.webp and grass-normal.webp
+Leafy Grass by Charlotte Baglioni
+https://polyhaven.com/a/leafy_grass
+
+gravel-detail.webp and gravel-normal.webp
+Gravel Ground 01 by Rob Tuytel
+https://polyhaven.com/a/gravel_ground_01
+
+Adapted from the 1K diffuse and OpenGL normal maps. The diffuse maps
+retain fine colour and luminance variation around neutral overlay grey.
+The normals were recentered and normalized. All maps use WebP.

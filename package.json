@@ -1,0 +1,46 @@
+{
+  "name": "synfall",
+  "version": "1.0.0",
+  "description": "SYNFALL browser RTS skirmish",
+  "scripts": {
+    "test": "cargo test",
+    "sim": "cargo build --release --lib --target wasm32-unknown-unknown && wasm-bindgen --target web --out-dir src/pkg target/wasm32-unknown-unknown/release/synfall.wasm",
+    "dev": "npm run sim && vite --host 0.0.0.0",
+    "build": "npm run sim && tsc --noEmit && vite build",
+    "asset": "blender -b -P tools/walker.py",
+    "capture": "node tools/capture.mjs",
+    "benchmark": "cargo run --release --",
+    "start": "node server.mjs",
+    "relay": "node tools/relay.mjs",
+    "duel": "node tools/duel.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leesalminen/synfall.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leesalminen/synfall/issues"
+  },
+  "homepage": "https://github.com/leesalminen/synfall#readme",
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/rajdhani": "^5.3.1",
+    "lucide-react": "^1.94.0",
+    "playcanvas": "^2.25.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sirv": "^3.0.2",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "type": "module",
+  "private": true
+}
